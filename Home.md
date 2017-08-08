@@ -20,9 +20,9 @@ Meet [the team](https://github.com/orgs/agenda/teams/maintainers/members).
 For those who will be generating releases:
 
 * Update [the changelog](https://github.com/agenda/agenda/blob/master/History.md) and clearly indicate affects of update to users, especially breaking changes.
-* Use [np](https://github.com/sindresorhus/np) - Don't be afraid to pump up major version if you merged in a breaking change. `np` will take care of the process so please don't change any of the version numbers in any files or create any git tags manually.
+* Use [np](https://github.com/sindresorhus/np) - Don't be afraid to pump up major version if you merged in a breaking change. `np` will take care of the process so please don't change any of the version numbers in any files or create any git tags manually.  
 
-To use `np` install it via `yarn global add np` or `npm install -g np`. Then just run `np` and follow the prompts.
+  To use `np` install it via `yarn global add np` or `npm install -g np`. Then just run `np` and follow the prompts.
 
 # Code of Conduct 
 [Ubuntu Code of Conducts](https://www.ubuntu.com/about/about-ubuntu/conduct) is a great read if you're new to open source community.
