@@ -20,9 +20,7 @@ Meet [the team](https://github.com/orgs/agenda/teams/maintainers/members).
 For those who will be generating releases:
 
 * Update [the changelog](https://github.com/agenda/agenda/blob/master/History.md) and clearly indicate affects of update to users, especially breaking changes.
-* Follow [semver](http://semver.org/) — don't be afraid to pump up major version if you merged in a breaking change.
-* [Update the package to NPM](https://docs.npmjs.com/getting-started/publishing-npm-packages#updating-the-package) - it will take care of updating the version on `package.json` so don't update that manually.
-* Ensure releases are [tagged on Github](https://help.github.com/articles/creating-releases/).
+* Use [np](https://github.com/sindresorhus/np) - Don't be afraid to pump up major version if you merged in a breaking change. `np` will take care of the process so please don't change any of the version numbers in any files or create any git tags manually.
 
 # Code of Conduct 
 [Ubuntu Code of Conducts](https://www.ubuntu.com/about/about-ubuntu/conduct) is a great read if you're new to open source community.
